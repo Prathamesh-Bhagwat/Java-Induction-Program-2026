@@ -14,6 +14,5 @@ public class EvenOddTask {
             System.out.println(number + " is Odd");
 
         }
-
     }
 }
