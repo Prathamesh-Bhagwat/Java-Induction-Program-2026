@@ -17,10 +17,31 @@ public class StringDemo {
 
         String studentName = "Prathamesh Bhagwat";
 
+        String student = new String("Prathamesh");
+
         System.out.println("Original String : "
                 + studentName);
 
         System.out.println();
+
+        // =========================================
+        // Immutability
+        // =========================================
+
+
+        System.out.println("\n========== STRING IMMUTABILITY ==========");
+
+        String name = "Java";
+
+        System.out.println("Original String : " + name);
+
+        name.concat(" Programming");
+
+        System.out.println("After concat() : " + name);
+
+        name = name.concat(" Programming");
+
+        System.out.println("After Reassign : " + name);
 
         // =========================================
         // LENGTH
@@ -130,6 +151,38 @@ public class StringDemo {
 
         System.out.println("Equals : "
                 + password1.equals(password2));
+
+
+
+        // =========================================
+        // String Builder
+        // =========================================
+
+        System.out.println("\n========== STRING BUILDER ==========");
+
+        StringBuilder sb = new StringBuilder("Java");
+
+        System.out.println(sb);
+
+        sb.append(" Programming");
+
+        System.out.println(sb);
+
+        sb.insert(4, " Core");
+
+        System.out.println(sb);
+
+        sb.replace(0, 4, "Python");
+
+        System.out.println(sb);
+
+        sb.delete(0, 7);
+
+        System.out.println(sb);
+
+        sb.reverse();
+
+        System.out.println(sb);
 
     }
 }

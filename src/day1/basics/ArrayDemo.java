@@ -149,5 +149,50 @@ public class ArrayDemo {
         System.out.println("Lowest Marks = "
                 + minimum);
 
+
+        // ==================== SHALLOW COPY ====================
+
+        System.out.println("\n==================== SHALLOW COPY ====================");
+
+        int[] original = {10, 20, 30, 40, 50};
+
+        // Both variables point to the SAME array
+        int[] shallowCopy = original;
+
+        System.out.println("Before Modification");
+        System.out.println("Original     : " + Arrays.toString(original));
+        System.out.println("Shallow Copy : " + Arrays.toString(shallowCopy));
+
+        // Modify shallow copy
+        shallowCopy[0] = 999;
+
+        System.out.println("\nAfter Modifying Shallow Copy");
+
+        System.out.println("Original     : " + Arrays.toString(original));
+        System.out.println("Shallow Copy : " + Arrays.toString(shallowCopy));
+
+        System.out.println("\nExplanation:");
+        System.out.println("Both variables point to the SAME array in memory.");
+
+        // ==================== DEEP COPY USING LOOP ====================
+
+        System.out.println("\n==================== DEEP COPY (LOOP) ====================");
+
+        int[] source = {10, 20, 30, 40, 50};
+
+        int[] deepCopy = new int[source.length];
+
+        for (int i = 0; i < source.length; i++) {
+            deepCopy[i] = source[i];
+        }
+
+        deepCopy[0] = 888;
+
+        System.out.println("Original : " + Arrays.toString(source));
+        System.out.println("Deep Copy: " + Arrays.toString(deepCopy));
+
+        System.out.println("\nExplanation:");
+        System.out.println("A NEW array is created, so changes do not affect the original.");
+
     }
 }
